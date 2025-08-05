@@ -1,0 +1,50 @@
+@import "tailwindcss";
+#root{
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  /* background-color: antiquewhite;  */
+}
+.add-per::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+    left: 584px;
+    height: 20%;
+    width: 9%;
+  background: url("/images/bggif.gif") no-repeat center center/cover;
+   background-size: cover;
+  z-index: -1;
+  opacity: 1; /* adjust if needed */
+  pointer-events: none;
+}
+@media (max-width: 444px) {
+  .add-per::before {
+     top: 313px;
+        left: 202px;
+        height: 8%;
+        width: 16%;
+  }
+}
+@media(max-width:972px){
+  .add-per::before{
+    top: 251px;
+        left: 308px;
+        height: 13%;
+        width: 18%;
+  }
+}
+
+.tile-red {
+  background-color: #fecaca !important;
+  border-radius: 6px;
+}
+.tile-blue {
+  background-color: #bfdbfe !important;
+  border-radius: 6px;
+}
+.tile-green {
+  background-color: #bbf7d0 !important;
+  border-radius: 6px;
+}
+
